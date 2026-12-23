@@ -320,6 +320,10 @@ a:focus-visible {
     }
 }
 
+/* =================================
+   9. EXPERIENCE SECTION
+================================= */
+
 .experience-card {
     background: #17243a;
     border: 1px solid #2d405b;
@@ -372,4 +376,3 @@ a:focus-visible {
 .experience-header:hover {
     background: #20314b;
 }
-
