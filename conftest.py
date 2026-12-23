@@ -19,3 +19,14 @@ def page(browser):
     yield page
 
     context.close()
+
+@pytest.fixture
+def api_request():
+    with sync_playwright() as p:
+        request = p.request.new_context(
+            base_url="https://jsonplaceholder.typicode.com"
+        )
+
+        yield request
+
+        request.dispose()
