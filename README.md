@@ -1,5 +1,5 @@
 # Sudipta Chakrabarty
-#QA & AI Engineering Portfolio
+# QA & AI Engineering Portfolio
 
 **Senior QA Engineer | Automation | API & Integration Testing | AI Quality Engineering**
 
