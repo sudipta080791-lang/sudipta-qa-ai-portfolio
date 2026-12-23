@@ -376,3 +376,15 @@ a:focus-visible {
 .experience-header:hover {
     background: #20314b;
 }
+/* =================================
+   10. CREATIVE PROJECTS
+================================= */
+
+.creative-banner {
+    width: 100%;
+    max-height: 260px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    display: block;
+}
