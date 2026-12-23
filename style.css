@@ -320,3 +320,56 @@ a:focus-visible {
     }
 }
 
+.experience-card {
+    background: #17243a;
+    border: 1px solid #2d405b;
+    border-radius: 12px;
+    margin: 20px 0;
+    overflow: hidden;
+}
+
+.experience-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    cursor: pointer;
+}
+
+.experience-header h3 {
+    margin: 0 0 8px;
+}
+
+.experience-header p {
+    margin: 0 0 5px;
+}
+
+.experience-header span {
+    color: #aab8cc;
+    font-size: 14px;
+}
+
+.experience-icon {
+    font-size: 24px;
+    color: #64d8cb;
+}
+
+.experience-details {
+    display: none;
+    padding: 0 20px 20px;
+    color: #d5deeb;
+}
+
+.experience-details ul {
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+.experience-card.active .experience-details {
+    display: block;
+}
+
+.experience-header:hover {
+    background: #20314b;
+}
+

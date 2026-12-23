@@ -85,32 +85,64 @@
 </section>
 
             
+
 <section id="experience" class="section">
     <h2>Professional Experience</h2>
 
-    <div class="project-card">
-        <h3>CSG International</h3>
-        <p><strong>Test Engineer II</strong></p>
-        <p>April 2022 – December 2026</p>
+    <div class="experience-card">
+        <div class="experience-header"
+             onclick="toggleExperience('csg-details')">
+            <div>
+                <h3>CSG International</h3>
+                <p>Test Engineer II</p>
+                <span>April 2022 – December 2026</span>
+            </div>
+            <span class="experience-icon">+</span>
+        </div>
 
-        <ul>
-            <li>Worked on enterprise telecommunications
-                and subscription management applications.</li>
+        <div id="csg-details" class="experience-details">
+            <ul>
+                <li>Worked on enterprise telecommunications
+                    and subscription management applications.</li>
+                <li>Performed UI, API and integration testing
+                    across critical business workflows.</li>
+                <li>Validated subscription activation,
+                    suspension and restoration workflows.</li>
+                <li>Worked with Gherkin, Azure DevOps,
+                    Bruno and DynamoDB during testing.</li>
+                <li>Contributed to AI-assisted QA workflows
+                    and Agentic AI initiatives.</li>
+            </ul>
+        </div>
+    </div>
 
-            <li>Performed UI, API and integration testing
-                across critical business workflows.</li>
+    <div class="experience-card">
+        <div class="experience-header"
+             onclick="toggleExperience('cognizant-details')">
+            <div>
+                <h3>Cognizant</h3>
+                <p>Associate</p>
+                <span>November 2013 – April 2022</span>
+            </div>
+            <span class="experience-icon">+</span>
+        </div>
 
-            <li>Validated subscription activation,
-                suspension and restoration workflows.</li>
-
-            <li>Worked with Gherkin, Azure DevOps,
-                Bruno and DynamoDB during testing.</li>
-
-            <li>Contributed to AI-assisted QA workflows
-                and Agentic AI initiatives.</li>
-        </ul>
+        <div id="cognizant-details" class="experience-details">
+            <ul>
+                <li>Worked across Investment Banking,
+                    Telecom and Retail/POS domains.</li>
+                <li>Performed functional, regression
+                    and integration testing.</li>
+                <li>Used Selenium for test automation
+                    and SQL for database validation.</li>
+                <li>Managed test cases and defects using
+                    HP ALM and Jira.</li>
+                <li>Worked with AWS Cloud environments.</li>
+            </ul>
+        </div>
     </div>
 </section>
+
 
         </section>
 
@@ -259,5 +291,25 @@
     <footer>
         © 2026 Sudipta Chakrabarty | QA & AI Engineering Portfolio
     </footer>
+
+
+<script>
+    function toggleExperience(id) {
+        const details = document.getElementById(id);
+        const card = details.closest('.experience-card');
+        const isOpen = card.classList.contains('active');
+    
+        document.querySelectorAll('.experience-card').forEach(item => {
+            item.classList.remove('active');
+            item.querySelector('.experience-icon').textContent = '+';
+        });
+    
+        if (!isOpen) {
+            card.classList.add('active');
+            card.querySelector('.experience-icon').textContent = '−';
+        }
+    }
+</script>
+    
 </body>
 </html>
