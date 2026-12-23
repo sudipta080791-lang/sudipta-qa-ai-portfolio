@@ -261,3 +261,29 @@ footer {
         font-size: 27px;
     }
 }
+
+
+/* PROJECT SHOWCASE ENHANCEMENTS */
+
+.project-card ul {
+    margin: 15px 0 15px 22px;
+    color: #aab8ca;
+}
+
+.project-card li {
+    margin-bottom: 8px;
+}
+
+.project-card strong {
+    color: #e2e8f0;
+}
+
+.project-card span {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 5px 12px;
+    background: #172554;
+    color: #7dd3fc;
+    border-radius: 20px;
+}
+
