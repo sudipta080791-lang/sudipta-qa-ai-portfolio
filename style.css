@@ -287,3 +287,36 @@ footer {
     border-radius: 20px;
 }
 
+/* RECRUITER-FRIENDLY POLISH */
+
+.project-card,
+.primary-btn,
+.secondary-btn {
+    cursor: pointer;
+}
+
+a:focus-visible {
+    outline: 2px solid #38bdf8;
+    outline-offset: 4px;
+}
+
+::selection {
+    background: #0284c7;
+    color: #ffffff;
+}
+
+@media (max-width: 400px) {
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .hero-buttons a {
+        width: 100%;
+        text-align: center;
+    }
+}
+
